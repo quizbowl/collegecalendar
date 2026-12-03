@@ -21,5 +21,5 @@ mirrors:
   - { date: 2026-11-07, region: 8B, name: Northwestern, url: https://hsquizbowl.org/forums/viewtopic.php?t=30588 }
   - { date: 2026-11-08, region: 8C, name: Case Western, eligible: Open, url: https://hsquizbowl.org/forums/viewtopic.php?t=30611 }
   - { date: 2027-01-09, region: 0L, name: Online, eligible: Open, url: https://hsquizbowl.org/forums/viewtopic.php?t=30747 }
-  - { date: 2027-01-16, region: 3B, name: Auburn }
+  - { date: 2027-01-16, region: 3B, name: Auburn, url: https://hsquizbowl.org/forums/viewtopic.php?t=30761 }
   - { date: TBD, region: 0P, name: Online, eligible: Open }
