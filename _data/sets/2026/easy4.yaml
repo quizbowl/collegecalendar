@@ -15,3 +15,4 @@ mirrors:
   - { date: 2026-10-03, region: 8C, name: Ohio State, url: https://hsquizbowl.org/forums/viewtopic.php?t=30494 }
   - { date: 2026-10-24, region: 1A, name: MIT, url: https://hsquizbowl.org/forums/viewtopic.php?t=30596 }
   - { date: 2026-10-24, region: 3A, name: USN, eligible: HS }
+  - { date: 2027-03-06, region: 7A, name: Tulsa, url: https://hsquizbowl.org/forums/viewtopic.php?t=30786 }
