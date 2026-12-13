@@ -21,4 +21,5 @@ mirrors:
   - { date: 2026-11-21, region: CA, name: McGill, url: https://hsquizbowl.org/forums/viewtopic.php?t=30672 }
   - { date: 2026-12-05, region: 2A, name: Swarthmore, url: https://hsquizbowl.org/forums/viewtopic.php?t=30608 }
   - { date: 2026-12-05, region: 8A, name: Iowa State, url: https://hsquizbowl.org/forums/viewtopic.php?t=30581 }
+  - { date: 2026-01-23, region: 8B, name: Chicago, url: https://hsquizbowl.org/forums/viewtopic.php?t=30795 }
   - { date: TBD, region: 0L, name: Online, eligible: Open }
