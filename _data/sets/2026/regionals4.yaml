@@ -20,7 +20,7 @@ mirrors:
   - { date: 2027-01-30, region: 5A, name: UC San Diego, url: https://hsquizbowl.org/forums/viewtopic.php?t=30778 } 
   - { date: 2027-01-30, region: 5B, name: Stanford, url: https://hsquizbowl.org/forums/viewtopic.php?t=30772 }
   - { date: 2027-01-30, region: 6A, name: Washington, url: https://hsquizbowl.org/forums/viewtopic.php?t=30784 }
-  - { date: 2027-01-30, region: 8A, name: Minnesota } 
+  - { date: 2027-01-30, region: 8A, name: Minnesota, url: https://hsquizbowl.org/forums/viewtopic.php?t=30804 } 
   - { date: 2027-01-30, region: 8C, name: Case Western, url: https://hsquizbowl.org/forums/viewtopic.php?t=30774 }
   - { date: 2027-01-30, region: CA, name: Ottawa, url: https://hsquizbowl.org/forums/viewtopic.php?t=30777 } 
   - { date: 2027-01-30, region: UK, name: Imperial College }
