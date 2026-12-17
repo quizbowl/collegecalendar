@@ -10,3 +10,4 @@ announceurl: https://hsquizbowl.org/forums/viewtopic.php?t=30037
 firstmirror: start of 2027
 speculative: yes
 mirrors:
+  - { date: 2027-03-20, region: UK, name: Imperial College, eligible: Open }
