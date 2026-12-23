@@ -14,3 +14,5 @@ mirrors:
   - { date: 2026-02-20, region: 8B, name: Illinois, url: https://hsquizbowl.org/forums/viewtopic.php?t=30700 }
   - { date: 2027-01-16, region: CA, name: Queen's, url: https://hsquizbowl.org/forums/viewtopic.php?t=30810 }
   - { date: 2027-01-16, region: CA, name: Toronto, url: https://hsquizbowl.org/forums/viewtopic.php?t=30769 }
+  - { date: 2027-01-17, region: 6A, name: British Columbia, eligible: Open, url: https://hsquizbowl.org/forums/viewtopic.php?t=30827 }
+  - { date: 2027-03-13, region: 6A, name: British Columbia, url: https://hsquizbowl.org/forums/viewtopic.php?t=30828 }
