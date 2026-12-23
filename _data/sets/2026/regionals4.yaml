@@ -24,4 +24,4 @@ mirrors:
   - { date: 2027-01-30, region: 8B, name: Northwestern, url: https://hsquizbowl.org/forums/viewtopic.php?t=30813 } 
   - { date: 2027-01-30, region: 8C, name: Case Western, url: https://hsquizbowl.org/forums/viewtopic.php?t=30774 }
   - { date: 2027-01-30, region: CA, name: Ottawa, url: https://hsquizbowl.org/forums/viewtopic.php?t=30777 } 
-  - { date: 2027-01-30, region: UK, name: Imperial College }
+  - { date: 2027-01-30, region: UK, name: Imperial College, url: https://hsquizbowl.org/forums/viewtopic.php?p=415227#p415227 }
